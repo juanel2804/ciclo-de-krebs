@@ -10,9 +10,28 @@
 </head>
 <body>
 <div id="toolbar">
-  <a href="download/El-Ciclo-de-Krebs.pdf" download>⬇ PDF</a>
-  <a href="download/El-Ciclo-de-Krebs.pptx" download>⬇ PPTX</a>
+  <button id="home-btn" title="Volver al inicio">⌂ Inicio</button>
   <button id="fs" title="Pantalla completa (F)">⛶</button>
+</div>
+
+<!-- PÁGINA DE INICIO -->
+<div id="home">
+  <div class="h-glow"></div>
+  <div class="h-wrap">
+    <div class="h-left">
+      <div class="kicker">Bioquímica · Presentación interactiva</div>
+      <h1>El ciclo de <span>Krebs</span></h1>
+      <p class="h-sub">La energía detrás de la vida. 11 diapositivas animadas, listas para exponer.</p>
+      <button id="start" class="h-start">▶ Iniciar presentación</button>
+      <p class="h-hint">Se abre en pantalla completa · avanza con → , clic o deslizando · <b>Esc</b> para salir</p>
+      <div class="h-dl">
+        <a href="download/El-Ciclo-de-Krebs.pdf" download class="dl"><span class="ic pdf">PDF</span><span><b>Presentación en PDF</b><small>1.3 MB · para imprimir o compartir</small></span></a>
+        <a href="download/El-Ciclo-de-Krebs.pptx" download class="dl"><span class="ic ppt">PPTX</span><span><b>Presentación en PowerPoint</b><small>1.9 MB · incluye notas del orador</small></span></a>
+      </div>
+      <a href="download/Guia-de-exposicion.pdf" download class="mini">📘 Descargar guía de exposición</a>
+    </div>
+    <div class="h-right"><div class="h-card"><img src="img/preview.jpg" alt="Vista previa"><button class="h-play" aria-label="Iniciar">▶</button></div></div>
+  </div>
 </div>
 
 <div id="viewport"><div id="stage">

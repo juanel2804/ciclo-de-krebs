@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El Ciclo de Krebs — La energía detrás de la vida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="toolbar">
+  <a href="download/El-Ciclo-de-Krebs.pdf" download>⬇ PDF</a>
+  <a href="download/El-Ciclo-de-Krebs.pptx" download>⬇ PPTX</a>
+  <button id="fs" title="Pantalla completa (F)">⛶</button>
+</div>
+
+<div id="viewport"><div id="stage">
+<div id="progress"></div>
+
+<!-- 1 PORTADA -->
+<section class="slide" id="s1">
+  <div class="bg"></div><div class="shade"></div>
+  <div class="txt">
+    <div class="kicker reveal" style="--d:.1">Bioquímica · Metabolismo energético</div>
+    <h1 class="reveal" style="--d:.3;margin-top:18px">EL CICLO DE <span>KREBS</span></h1>
+    <p class="tag reveal" style="--d:.6">La energía detrás de la vida.</p>
+    <div class="team-t reveal" style="--d:.8">EQUIPO</div>
+    <div class="team reveal" style="--d:.9">
+      <span>Nehring Rojas Lourie Sophia</span><span>Morales Ramirez Jhana</span><span>Sanchez Perez Neftalí</span>
+      <span>Avila García Fidel Alejandro</span><span>Solis Pioquinto Donovan Israel</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2 CICLO -->
+<section class="slide" id="s2">
+  <div class="kicker reveal">Dentro de la mitocondria</div>
+  <div class="split" style="grid-template-columns:.78fr 1.22fr;height:620px;margin-top:-8px">
+    <div class="col">
+      <h2 class="reveal" style="--d:.1">Una <em>rueda molecular</em> dentro de la mitocondria</h2>
+      <p class="lead reveal" style="--d:.25">Ocho etapas ocurren en la matriz mitocondrial. Entra acetil-CoA, el ciclo avanza y se libera CO₂.</p>
+      <div class="simple reveal" style="--d:.4"><b>En simple:</b><span>Una rueda que gira 8 pasos: entra “combustible” y sale energía guardada.</span></div>
+    </div>
+    <div class="col"><svg id="wheel" viewBox="70 90 780 580" style="width:100%;height:100%"></svg></div>
+  </div>
+</section>
+
+<!-- 3 TRANSPORTADORES -->
+<section class="slide" id="s3">
+  <div class="blob"></div>
+  <img class="artimg float" src="img/p3_0.png" style="right:70px;top:80px;width:430px" alt="">
+  <div style="width:640px">
+    <div class="kicker reveal">Captura de energía</div>
+    <h2 class="reveal" style="--d:.1">Los transportadores <em>llevan la energía</em></h2>
+    <div class="cards">
+      <div class="card reveal" style="--d:.3"><div class="ic" style="background:linear-gradient(135deg,#35e0ff,#2a7bff)">🚕</div><h3>NADH</h3><p>Taxi de electrones.</p></div>
+      <div class="card reveal" style="--d:.45"><div class="ic" style="background:linear-gradient(135deg,#ff4fd8,#8a4dff)">⚡</div><h3>FADH₂</h3><p>Transporte de electrones.</p></div>
+      <div class="card reveal" style="--d:.6"><div class="ic" style="background:linear-gradient(135deg,#ffc857,#ff8a3d)">🪙</div><h3>GTP</h3><p>Moneda energética.</p></div>
+    </div>
+    <p class="lead reveal" style="--d:.8;margin-top:24px;font-size:19px">La energía queda capturada para la siguiente etapa.</p>
+    <div class="simple reveal" style="--d:.95"><b>En simple:</b><span>Son los “camiones de carga” que llevan la energía a la siguiente estación.</span></div>
+  </div>
+</section>
+
+<!-- 4 TERMODINÁMICA -->
+<section class="slide" id="s4">
+  <div class="split">
+    <div class="col">
+      <div class="kicker reveal">La idea física</div>
+      <h2 class="reveal" style="--d:.1">La <em>termodinámica</em> estudia las transformaciones</h2>
+      <div class="dg">
+        <div class="reveal" style="--d:.3"><b>ΔG</b>energía libre disponible.</div>
+        <div class="reveal" style="--d:.45"><b>ΔG &lt; 0</b>reacción espontánea.</div>
+        <div class="reveal" style="--d:.6"><b>→</b>una forma de energía cambia en otra.</div>
+      </div>
+      <div class="simple reveal" style="--d:.8"><b>En simple:</b><span>Como una bola que rueda cuesta abajo: pierde altura y esa energía se aprovecha.</span></div>
+    </div>
+    <div class="imgcard reveal" style="--d:.3"><img src="img/p4_0.png" alt="Bola rodando cuesta abajo"></div>
+  </div>
+</section>
+
+<!-- 5 ENERGIA LIBRE -->
+<section class="slide" id="s5">
+  <div class="split">
+    <div class="col">
+      <div class="kicker reveal">Energía libre</div>
+      <h2 class="reveal" style="--d:.1">Cuando ΔG es negativo, la <em>energía puede salir</em></h2>
+      <div class="dg">
+        <div class="reveal" style="--d:.3"><b>Proceso</b>exergónico</div>
+        <div class="reveal" style="--d:.45"><b style="font-size:19px">Reactivos →</b>productos + energía</div>
+      </div>
+      <p class="lead reveal" style="--d:.7;margin-top:16px;font-size:18px">La célula captura esa energía. La diferencia entre ambos estados es ΔG: una caída de energía libre disponible.</p>
+    </div>
+    <div class="chart reveal" style="--d:.2">
+      <div style="position:absolute;left:34px;top:12px;font-size:14px;color:var(--mut)">Energía libre</div>
+      <div class="axis"></div>
+      <div class="bars">
+        <div class="bar r" style="--h:290px;--d:.4">100</div>
+        <div class="bar p" style="--h:116px;--d:1.0">40</div>
+      </div>
+      <div class="blabel" style="left:114px">Reactivos</div>
+      <div class="blabel" style="right:55px">Productos</div>
+      <div class="dgarrow">↓ ΔG = −60<small>energía libre disponible</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 REDOX -->
+<section class="slide" id="s6">
+  <div class="kicker reveal">Electrones en movimiento</div>
+  <h2 class="reveal" style="--d:.1;margin-bottom:4px">Oxidar es <em>transferir electrones</em></h2>
+  <div class="redox">
+    <div class="pill pl pop" style="--d:.3"><h3>Oxidación</h3><p>Pierde electrones.</p></div>
+    <div class="pill pr pop" style="--d:.45"><h3>Reducción</h3><p>Gana electrones.</p></div>
+    <div class="eflow fadein" style="--d:.8"><div class="eline"></div>
+      <div class="e" style="animation-delay:0s">e⁻</div><div class="e" style="animation-delay:1s">e⁻</div><div class="e" style="animation-delay:2s">e⁻</div>
+    </div>
+  </div>
+  <p class="lead reveal" style="--d:.9;max-width:none;text-align:center;font-size:22px">NADH y FADH₂ los transportan.</p>
+  <div class="mnemo reveal" style="--d:1.1">Truco: <b>LEO</b> el león dice <b>GER</b> — <b>L</b>oses <b>E</b>lectrons = <b>O</b>xidación · <b>G</b>ain <b>E</b>lectrons = <b>R</b>educción</div>
+</section>
+
+<!-- 7 BALANCE -->
+<section class="slide" id="s7">
+  <div class="kicker reveal">Balance de una vuelta</div>
+  <h2 class="reveal" style="--d:.1">Una vuelta captura <em>cuatro resultados clave</em></h2>
+  <div class="stats">
+    <div class="stat pop" style="--d:.3;--c:#35e0ff"><div class="n" data-to="3">0</div><div class="t">NADH</div><div class="s">por acetil-CoA</div></div>
+    <div class="stat pop" style="--d:.45;--c:#ff4fd8"><div class="n" data-to="1">0</div><div class="t">FADH₂</div><div class="s">por acetil-CoA</div></div>
+    <div class="stat pop" style="--d:.6;--c:#ffc857"><div class="n" data-to="1">0</div><div class="t">GTP</div><div class="s">por acetil-CoA</div></div>
+    <div class="stat pop" style="--d:.75;--c:#7dff9b"><div class="n" data-to="2">0</div><div class="t">CO₂</div><div class="s">por acetil-CoA</div></div>
+  </div>
+  <div class="note reveal" style="--d:1">Balance por cada acetil-CoA. El ciclo produce directamente <b>GTP y coenzimas reducidas</b>; la mayor parte del <b>ATP</b> se forma después. Por glucosa: <b>36–38 ATP</b> en la estimación tradicional o aproximadamente <b>30–32 ATP</b> en la moderna; el rendimiento real puede variar.</div>
+</section>
+
+<!-- 8 CADENA -->
+<section class="slide" id="s8">
+  <div class="kicker reveal">Después del ciclo</div>
+  <h2 class="reveal" style="--d:.1;font-size:46px">La cadena de electrones <em>convierte el flujo en gradiente</em></h2>
+  <p class="lead reveal" style="--d:.25;max-width:900px;font-size:19px">NADH y FADH₂ entregan electrones a proteínas de la membrana interna. El transporte electrónico bombea protones y crea un gradiente.</p>
+  <svg id="etc" class="etc reveal" style="--d:.4" viewBox="0 0 1136 330"></svg>
+</section>
+
+<!-- 9 GRADIENTE -->
+<section class="slide" id="s9">
+  <div class="split" style="grid-template-columns:.8fr 1.2fr">
+    <div class="col">
+      <div class="kicker reveal">Potencial almacenado</div>
+      <h2 class="reveal" style="--d:.1">El gradiente de H⁺ funciona como <em>una presa</em></h2>
+      <div class="three">
+        <div class="reveal" style="--d:.3"><i>1</i>Acumulación de protones.</div>
+        <div class="reveal" style="--d:.45"><i>2</i>Gradiente electroquímico.</div>
+        <div class="reveal" style="--d:.6"><i>3</i>Energía potencial almacenada.</div>
+      </div>
+      <div class="simple reveal" style="--d:.8"><b>En simple:</b><span>Como el agua detrás de una presa: está lista para soltarse y mover una turbina.</span></div>
+    </div>
+    <div class="imgcard reveal" style="--d:.25"><img src="img/p9_0.png" alt="Presa y gradiente de protones"></div>
+  </div>
+</section>
+
+<!-- 10 ATP SINTASA -->
+<section class="slide" id="s10">
+  <div class="blob v"></div>
+  <img class="artimg float" src="img/p10_0.png" style="right:75px;top:70px;width:430px" alt="ATP sintasa">
+  <div class="spark" style="right:285px;top:150px;animation-delay:0s"></div>
+  <div class="spark" style="right:262px;top:150px;animation-delay:.8s"></div>
+  <div class="spark" style="right:308px;top:150px;animation-delay:1.6s"></div>
+  <div class="atpbadge">ATP ⚡</div>
+  <div style="width:640px">
+    <div class="kicker reveal">La última conversión</div>
+    <h2 class="reveal" style="--d:.1">La ATP sintasa es <em>una turbina celular</em></h2>
+    <div class="three">
+      <div class="reveal" style="--d:.3"><i>1</i>Regresan los protones.</div>
+      <div class="reveal" style="--d:.45"><i>2</i>La proteína gira.</div>
+      <div class="reveal" style="--d:.6"><i>3</i>Se produce ATP.</div>
+    </div>
+    <p class="lead reveal" style="--d:.8;margin-top:22px;font-size:19px">La síntesis depende del gradiente de protones.</p>
+  </div>
+</section>
+
+<!-- 11 RESUMEN -->
+<section class="slide" id="s11">
+  <div class="kicker reveal">Resumen</div>
+  <h2 class="reveal" style="--d:.1">Todo el camino, <em>en un vistazo</em></h2>
+  <div class="flow">
+    <div class="fnode pop" style="--d:.3"><div class="em">🍞</div><b>Acetil-CoA</b><small>entra al ciclo</small></div><div class="farrow fadein" style="--d:.4">➜</div>
+    <div class="fnode pop" style="--d:.5"><div class="em">🔄</div><b>Krebs</b><small>8 etapas · CO₂</small></div><div class="farrow fadein" style="--d:.6">➜</div>
+    <div class="fnode pop" style="--d:.7"><div class="em">🚕</div><b>NADH · FADH₂</b><small>llevan e⁻</small></div><div class="farrow fadein" style="--d:.8">➜</div>
+    <div class="fnode pop" style="--d:.9"><div class="em">🔋</div><b>Gradiente H⁺</b><small>cadena de e⁻</small></div><div class="farrow fadein" style="--d:1">➜</div>
+    <div class="fnode pop" style="--d:1.1"><div class="em">⚙️</div><b>ATP sintasa</b><small>gira y fabrica</small></div>
+  </div>
+  <div class="big reveal" style="--d:1.4">Resultado: <em>ATP</em>, la energía que mantiene viva a la célula.</div>
+</section>
+
+<button class="nav" id="prev">‹</button><button class="nav" id="next">›</button>
+<div id="brand">El ciclo de Krebs</div><div id="num"></div>
+</div></div>
+<script src="app.js"></script>
+</body>
+</html>
